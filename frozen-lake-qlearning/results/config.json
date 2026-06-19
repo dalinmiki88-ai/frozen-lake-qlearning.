@@ -1,0 +1,10 @@
+{
+  "alpha": 0.2,
+  "gamma": 0.99,
+  "epsilon_start": 1.0,
+  "epsilon_min": 0.01,
+  "epsilon_decay": 0.9995,
+  "n_episodes": 30000,
+  "max_steps": 200,
+  "seed": 42
+}

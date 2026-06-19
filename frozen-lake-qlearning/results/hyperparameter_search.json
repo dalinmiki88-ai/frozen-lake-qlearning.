@@ -1,0 +1,74 @@
+[
+  {
+    "alpha": 0.05,
+    "gamma": 0.95,
+    "epsilon_decay": 0.9995,
+    "final_success_rate": 0.99
+  },
+  {
+    "alpha": 0.05,
+    "gamma": 0.95,
+    "epsilon_decay": 0.9997,
+    "final_success_rate": 0.9875
+  },
+  {
+    "alpha": 0.05,
+    "gamma": 0.99,
+    "epsilon_decay": 0.9995,
+    "final_success_rate": 0.99
+  },
+  {
+    "alpha": 0.05,
+    "gamma": 0.99,
+    "epsilon_decay": 0.9997,
+    "final_success_rate": 0.988
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 0.95,
+    "epsilon_decay": 0.9995,
+    "final_success_rate": 0.99
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 0.95,
+    "epsilon_decay": 0.9997,
+    "final_success_rate": 0.9835
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 0.99,
+    "epsilon_decay": 0.9995,
+    "final_success_rate": 0.9905
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 0.99,
+    "epsilon_decay": 0.9997,
+    "final_success_rate": 0.9865
+  },
+  {
+    "alpha": 0.2,
+    "gamma": 0.95,
+    "epsilon_decay": 0.9995,
+    "final_success_rate": 0.99
+  },
+  {
+    "alpha": 0.2,
+    "gamma": 0.95,
+    "epsilon_decay": 0.9997,
+    "final_success_rate": 0.9825
+  },
+  {
+    "alpha": 0.2,
+    "gamma": 0.99,
+    "epsilon_decay": 0.9995,
+    "final_success_rate": 0.994
+  },
+  {
+    "alpha": 0.2,
+    "gamma": 0.99,
+    "epsilon_decay": 0.9997,
+    "final_success_rate": 0.985
+  }
+]

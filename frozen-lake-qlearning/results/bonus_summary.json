@@ -1,0 +1,38 @@
+{
+  "slippery_experiment": {
+    "deterministic": {
+      "n_episodes": 500,
+      "success_rate": 100.0,
+      "avg_reward": 1.0,
+      "successes": 500,
+      "failures": 0,
+      "avg_steps_success": 14.0
+    },
+    "slippery": {
+      "n_episodes": 500,
+      "success_rate": 89.4,
+      "avg_reward": 0.894,
+      "successes": 447,
+      "failures": 53,
+      "avg_steps_success": 88.28187919463087
+    }
+  },
+  "exploration_comparison": {
+    "pure_epsilon_greedy": {
+      "n_episodes": 500,
+      "success_rate": 100.0,
+      "avg_reward": 1.0,
+      "successes": 500,
+      "failures": 0,
+      "avg_steps_success": 14.0
+    },
+    "decaying_epsilon_greedy": {
+      "n_episodes": 500,
+      "success_rate": 100.0,
+      "avg_reward": 1.0,
+      "successes": 500,
+      "failures": 0,
+      "avg_steps_success": 14.0
+    }
+  }
+}
